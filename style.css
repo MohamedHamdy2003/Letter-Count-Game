@@ -1,0 +1,125 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 80vh;
+}
+
+.divide {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.description {
+    padding: 10px 20px;
+    font-size: larger;
+    font-weight: 700;
+}
+
+.mb-2 {
+    margin-bottom: 20px;
+}
+
+.gap-15 {
+    gap: 15px;
+}
+/* Start Header  */
+
+#game {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 40px;
+    border: 2px gray solid;
+    border-radius: 8px;
+    padding: 15px 30px;
+}
+
+.header h3 {
+    font-size: 25px;
+    color: rgb(220, 220, 27);
+    font-weight: 900;
+    margin-bottom: 20px;
+}
+
+.header h4 {
+    color: rgb(85, 85, 177);
+    font-weight: 700;
+} 
+
+.header h4 span {
+    color: rgba(138, 137, 137, 0.829);
+}
+/* End Header */
+
+/* Start Game body */
+.gameBody {
+    display: flex;
+    align-items: space-between;
+    justify-content: center;
+    flex-direction: column;
+    gap: 35px;
+}
+
+.valueInput, .valueOutput {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#input {
+    width: 200px;
+    height: 40px;
+    padding: 10px;
+    margin-top: 5px;
+    border: 2px solid #ccc;
+    border-radius: 5px;
+    font-size: 18px;
+    color: #333333;
+    background-color: #f5f5f592;
+}
+
+.divide .text {
+    color: azure;
+    border-radius: 8px;
+}
+
+.divide .text-1 {
+    background-color: rgb(40, 127, 40);
+}
+
+.divide .text-2 {
+    background-color: rgb(37, 37, 87);
+}
+
+.column {
+    flex-direction: column;
+}
+
+.border {
+    border: solid 2px rgb(102, 102, 249);
+    border-radius: 5px;
+}
+
+.p-5 {
+    padding: 10px 15px;
+}
+
+#stringInput, #letterInput, #outputTextArea {
+    border: green 1.8px solid;
+    border-radius: 3px;
+    height: 30px;
+    padding: 5px 5px;
+    font-size: 20px;
+    font-weight: 500;
+}
+/* End Game Body */
